@@ -22,7 +22,7 @@
 ## Slayt 3 — Sohbet Uzadığında Ne Bozuluyor? *(1. Konuşmacı)*
 - **İpuçları:** `Persona Drift (20 yaş öğrenci → 10 yıllık yönetici)` · `Role Confusion (öğrenci danışman gibi davranır)` · `Echoing (üslup ve tavır taklidi)` · `SPASM sistemi`
 - **Doğal Anlatım:**
-  > “Sohbet uzadığında üç temel problem ortaya çıkıyor. Soldaki ilk problem Persona Drift, yani karakter kayması. Örnekte başlangıçta 20 yaşında bir öğrenci olarak tanımlanan ajan, konuşmanın ilerleyen kısmında 10 yıllık yöneticilik deneyiminden bahsediyor. Yani kendisine verilen karakterden uzaklaşıyor. Ortadaki problem Role Confusion, yani rol karışıklığı. Burada öğrenci kendi rolünü bırakıp danışman gibi davranmaya başlıyor. Son olarak sağda Echoing var. Burada ise ajan, karşı tarafın konuşma biçimini ve tavrını taklit etmeye başlıyor. Araştırmacılar bu problemleri azaltmak için SPASM adını verdikleri sistemi geliştirmişler.”
+  > “Sohbet uzayınca 3 temel problem ortaya çıkıyo. Soldaki problem Persona Drift, yani karakter kayması. Örnekte başlangıçta 20 yaşında bi öğrenci olarak tanımlanan ajan, konuşma ilerleyince 10 yıllık yöneticilik deneyiminden bahsediyo; yani kendine verilen karakterden uzaklaşıyo. Ortadaki problem ise Role Confusion; burda öğrenci rolünü bırakıp danışman gibi davranmaya başlıyo. Son olarak Echoing var; burda da ajan karşı tarafın konuşma biçimini ve tavrını taklit etmeye başlıyo. Araştırmacılar da bunları azaltmak için SPASM adı verilen bi sistem geliştirmişler.”
 
 ---
 
