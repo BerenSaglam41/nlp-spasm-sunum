@@ -8,7 +8,7 @@
 ## Slayt 1 — Kapak *(1. Konuşmacı)*
 - **İpuçları:** `SPASM makalesi` · `İki yapay zekâ karakterini koruyabiliyor mu?` · `1. Konuşmacı: Problem & Yöntem · 2. Konuşmacı: Sonuçlar & Değerlendirme`
 - **Doğal Anlatım:**
-  > “Merhaba hocam, merhaba arkadaşlar. Bugün arkadaşım ile birlikte SPASM isimli makaleyi anlatacağız. Bu çalışma, iki yapay zekânın karşılıklı konuşması ve bu konuşma sırasında kendilerine verilen karakterleri ne kadar koruyabildikleri üzerine. Ben öncelikle makalenin ele aldığı problemden ve önerilen yöntemin nasıl çalıştığından bahsedeceğim. Ardından arkadaşım deney sonuçlarını ve bizim bu çalışma hakkındaki değerlendirmelerimizi anlatacak.”
+  > “Merhaba arkadaşlar, bugün arkadaşımla SPASM isimli makaleyi anlatıcaz. Bu çalışma, iki yapay zekânın karşılıklı konuşması ve bu konuşma sırasında kendilerine verilen karakterleri ne kadar koruyabildikleri üzerine. Ben öncelikle makalenin ele aldığı problemden ve önerilen yöntemin nasıl çalıştığından bahsedeceğim. Ardından arkadaşım deney sonuçlarını ve bizim bu çalışma hakkındaki değerlendirmelerimizi anlatacak.”
 
 ---
 
