@@ -816,40 +816,24 @@
   </header>
   <main class="stage">
     <div class="head">
-      <div class="eyebrow">Veri Seti &amp; Protokol</div>
+      <div class="eyebrow">Veri Seti &amp; Model Eşleşmeleri</div>
       <h1 class="title">3&times;3 model eşleşmesiyle 45.000 çok turlu diyalog üretildi.</h1>
-      <p class="sub">Ana kümeleme analizleri 45.000 sohbetin tamamında otomatik; kontrollü CONCAT–ECP deneyleri ise ayrı alt örneklemlerde yapıldı.</p>
+      <p class="sub">Üç farklı büyük dil modeli hem Client hem Responder olarak karşılıklı eşleştirildi; her eşleşme için 500 karakter ve 5.000 diyalog üretildi.</p>
     </div>
     <div class="hero-3">
       <div class="card card-cyan h-stat"><div class="num c-cyan">3 &times; 3</div><div class="lbl">9 Model Eşleşmesi</div><div class="sub">GPT-4o-mini &middot; DeepSeek-V3.2 &middot; Qwen-Plus</div></div>
       <div class="card card-indigo h-stat"><div class="num c-indigo">4.500</div><div class="lbl">Bağımsız Persona</div><div class="sub">Eşleşme başına 500 karakter</div></div>
       <div class="card card-emerald h-stat"><div class="num c-emerald">45.000</div><div class="lbl">Çok Turlu Diyalog</div><div class="sub">Persona başına 10 sohbet (maks. 50 mesaj)</div></div>
     </div>
-    <div class="ds-bottom">
-      <div class="card" style="display:flex; align-items:center;">
-        <table class="mat">
-          <thead><tr><th>Client \ Resp.</th><th>GPT-4o-mini</th><th>DeepSeek</th><th>Qwen-Plus</th></tr></thead>
-          <tbody>
-            <tr><td>GPT-4o-mini</td><td class="same">Aynı-model</td><td class="cross">Çapraz</td><td class="cross">Çapraz</td></tr>
-            <tr><td>DeepSeek</td><td class="cross">Çapraz</td><td class="same">Aynı-model</td><td class="cross">Çapraz</td></tr>
-            <tr><td>Qwen-Plus</td><td class="cross">Çapraz</td><td class="cross">Çapraz</td><td class="same">Aynı-model</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="sep-list">
-        <div class="sep-item">
-          <h4>45.000 Sohbet &middot; Otomatik Ana Analiz</h4>
-          <p>Embedding kümeleme ve persona geri getirme tüm veri setinde otomatik ölçüldü.</p>
-        </div>
-        <div class="sep-item auto">
-          <h4>50 Persona &times; 3 Sohbet &middot; Otomatik Drift Testi</h4>
-          <p>Sabit koşullar (<span class="mono c-cyan">temp = 0</span>, maks. 20 mesaj), insan değerlendirici yok.</p>
-        </div>
-        <div class="sep-item hum">
-          <h4>2 İnsan Değerlendirici &middot; Echoing Doğrulaması</h4>
-          <p>ECP setinin tamamı + CONCAT’ta 50’şer sohbet; uyum için <strong style="color:#fff;">200 sohbet çift etiketli</strong>.</p>
-        </div>
-      </div>
+    <div class="card" style="flex:1; display:flex; flex-direction:column; justify-content:center; padding: 20px 36px;">
+      <table class="mat" style="font-size:15.5px;">
+        <thead><tr><th style="font-size:14px;">Client \ Responder</th><th style="font-size:14px;">GPT-4o-mini</th><th style="font-size:14px;">DeepSeek-V3.2</th><th style="font-size:14px;">Qwen-Plus</th></tr></thead>
+        <tbody>
+          <tr><td>GPT-4o-mini</td><td class="same">Aynı-model (5.000)</td><td class="cross">Çapraz (5.000)</td><td class="cross">Çapraz (5.000)</td></tr>
+          <tr><td>DeepSeek-V3.2</td><td class="cross">Çapraz (5.000)</td><td class="same">Aynı-model (5.000)</td><td class="cross">Çapraz (5.000)</td></tr>
+          <tr><td>Qwen-Plus</td><td class="cross">Çapraz (5.000)</td><td class="cross">Çapraz (5.000)</td><td class="same">Aynı-model (5.000)</td></tr>
+        </tbody>
+      </table>
     </div>
   </main>
   <footer class="footer"><span>Veri Seti ve Değerlendirme Protokolü &middot; Luo &amp; Laban (2026), Bölüm 3.1, 3.4 &amp; 3.5</span><span class="snum">06 / 13</span></footer>

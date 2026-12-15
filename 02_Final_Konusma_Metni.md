@@ -41,16 +41,16 @@
 ---
 
 ## Slayt 6 — 3×3 Model Eşleşmesiyle 45.000 Çok Turlu Diyalog Üretildi *(2. Konuşmacı)*
-- **İpuçları:** `GPT-4o-mini · DeepSeek-V3.2 · Qwen-Plus → 9 eşleşme` · `4.500 persona · 45.000 diyalog` · `45.000 otomatik · Drift 50 persona otomatik · Echoing 2 insan (200 çift etiket)`
+- **İpuçları:** `GPT-4o-mini · DeepSeek-V3.2 · Qwen-Plus → 9 eşleşme` · `3 aynı-model + 6 çapraz` · `Eşleşme başına 500 persona × 10 sohbet = 5.000` · `Toplam 4.500 persona, 45.000 diyalog`
 - **Doğal Anlatım:**
-  > “Teşekkürler. Yazarlar sistemi test etmek için GPT-4o-mini, DeepSeek-V3.2 ve Qwen-Plus modellerini karşılıklı eşleştirerek 9 farklı ikili oluşturmuşlar. Her eşleşme için 500 karakter ve karakter başına 10 sohbetle toplam 4.500 persona ve 45.000 diyalog üretilmiş. Sağ tarafta değerlendirme kapsamı üçe ayrılıyor. Kümeleme analizleri 45.000 sohbetin tamamında otomatik yapılmış. Karakter kayması testi 50 karakter üzerinde yine tamamen otomatik yürütülmüş, yani orada insan değerlendirici yok. Rol taklidi içinse iki eğitimli insan çalışmış ve aralarındaki uyumu ölçmek için 200 sohbeti çift etiketlemişler.”
+  > “Teşekkürler. Yazarlar sistemi test etmek için GPT-4o-mini, DeepSeek-V3.2 ve Qwen-Plus modellerini karşılıklı eşleştirerek 9 farklı ikili oluşturmuşlar. Alttaki tabloda gördüğünüz gibi bunların üçü aynı modelin kendisiyle eşleştiği, altısı ise farklı modellerin karşılıklı konuştuğu çapraz eşleşmeler. Her eşleşme için 500 karakter ve karakter başına 10 sohbetle toplam 4.500 bağımsız persona ve 45.000 çok turlu diyalog üretilmiş.”
 
 ---
 
 ## Slayt 7 — Başarı Üç Eksende Ölçüldü: Ayrışma, Kayma ve Rol Taklidi *(2. Konuşmacı)*
-- **İpuçları:** `1. Persona Yapısı (aynı karakter yakın, farklılar ayrı mı?)` · `2. Persona Drift (Tur 0 vs t kontrol soruları)` · `3. Echoing (rol taklidi içeren sohbet %, Qwen-max + 2 insan)`
+- **İpuçları:** `1. Persona Yapısı (45.000 otomatik · Silhouette/DBI/Acc@K)` · `2. Persona Drift (50 persona otomatik, insan yok)` · `3. Echoing (Qwen-max + 2 insan, 200 çift etiket)`
 - **Doğal Anlatım:**
-  > “Yazarlar yöntemin başarısını üç farklı açıdan incelemişler. İlk olarak Persona Yapısı ölçülüyor. Burada aynı karaktere ait sohbetlerin birbirine yakın toplanıp farklı karakterlerden ne kadar net ayrıldığına bakılıyor; ekrandaki Silhouette, DBI ve Accuracy@K metrikleri bunu sayısallaştırıyor. İkinci olarak Persona Drift, yani zamanla kayma ölçülüyor. Sohbetin başında ve ilerleyen turlarda sorulan kontrol sorularındaki sapma otomatik olarak hesaplanıyor. Üçüncü olarak da Echoing oranı var. Bu oran, en az bir rol taklidi içeren sohbetlerin yüzdesini gösteriyor. Önce Qwen-max otomatik tarama yapıyor, ardından iki insan sonucu doğruluyor.”
+  > “Yazarlar yöntemin başarısını üç farklı açıdan ölçmüşler. İlk olarak Persona Yapısı, 45.000 sohbetin tamamında otomatik incelenmiş; aynı karaktere ait sohbetlerin birbirine yakın toplanıp farklı karakterlerden ne kadar net ayrıldığına bakılıyor. İkinci olarak Persona Drift, yani zamanla kayma 50 karakter üzerinde yine tamamen otomatik ölçülmüş; sohbet başında ve ilerleyen turlarda sorulan kontrol sorularındaki sapmaya bakılıyor. Üçüncü olarak da Echoing oranı var. Bu oran, en az bir rol taklidi içeren sohbetlerin yüzdesini gösteriyor. Önce Qwen-max otomatik tarama yapıyor, ardından iki insan değerlendirici sonucu doğruluyor ve uyum için 200 sohbeti çift etiketliyorlar.”
 
 ---
 
