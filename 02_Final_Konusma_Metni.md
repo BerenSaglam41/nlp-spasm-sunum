@@ -62,16 +62,16 @@
 ---
 
 ## Slayt 9 — ECP Karakter Kaymasını Azaltıyor; Ancak Etki Modele Göre Değişiyor *(2. Konuşmacı)*
-- **İpuçları:** `Cohen's d = standart etki büyüklüğü (% değil)` · `Negatif = azalma yönü, hepsi anlamlı değil` · `GPT Duygu −0.75 · DeepSeek Motivasyon p = 0.460` · `Responder baskınlığı`
+- **İpuçları:** `Çubuk uzunsa iyileşme büyük (Cohen's d = etki büyüklüğü, % değil)` · `En güçlü: GPT Duygu −0.75` · `DeepSeek Motivasyon p = 0.460 (anlamlı fark yok)` · `Responder baskınlığı`
 - **Doğal Anlatım:**
-  > “Karakter kaymasında ise sonuç her modelde aynı değil. Grafikteki Cohen's d bir yüzde değil, standartlaştırılmış etki büyüklüğü. Değerlerin negatif olması gözlenen kaymanın azaldığı yönü gösteriyor; ancak bu her azalmanın istatistiksel olarak anlamlı olduğu anlamına gelmiyor. En güçlü iyileşme GPT-4o-mini'nin duygu boyutunda, eksi 0.75 ile elde edilmiş. Buna karşılık DeepSeek'in motivasyon boyutunda p değeri 0.460; yani burada istatistiksel olarak anlamlı bir fark bulunmamış. Sol alttaki ek bulguya göre de sohbetin yapısını asıl belirleyen taraf Responder modeli.”
+  > “Karakter kaymasında, yani Persona Drift tarafında da ECP genel olarak kaymayı azaltmış; grafikte çubuk ne kadar uzunsa iyileşme o kadar büyük. En güçlü iyileşme GPT-4o-mini'nin duygu boyutunda olmuş. Ama sonuç her modelde aynı değil: sağdaki kesikli küçük çubukta gördüğünüz gibi DeepSeek'in motivasyon boyutunda istatistiksel olarak anlamlı bir fark çıkmamış. Ek olarak, sohbetin genel yapısını asıl belirleyen tarafın da Responder modeli olduğu görülmüş.”
 
 ---
 
 ## Slayt 10 — Türkçede İşe Yarar mı? Özne Düşürme ve Ekler Yeni Hipotezler Doğuruyor *(2. Konuşmacı)*
 - **İpuçları:** `Türkçede doğrudan SPASM/ECP testi yok` · `İngilizce: I/you (özne), me (nesne)` · `Türkçe: -um/-sin (fiil ekleri), Bana (dolaylı tümleç)` · `Henüz test edilmemiş hipotez`
 - **Doğal Anlatım:**
-  > “Bu yöntemin Türkçede de işe yarayıp yaramayacağını değerlendirdik. Literatür taramamızda Türkçe üzerinde doğrudan bir SPASM veya ECP testine rastlamadık; Syn-TurnTurk ve TurkBench farklı görevlere odaklanıyor. Ortadaki örneğe baktığımızda İngilizcede I ve you açık özne zamiri, me ise nesne zamiri olarak cümlede yer alıyor. Türkçede ise özneler düşüyor ve kişi bilgisi kırmızı -um ile yeşil -sin fiil eklerine taşınıyor; Bana ise dolaylı tümleç oluyor. Türkçenin bu eklemeli yapısının, özne düşürme özelliğinin ve sen-siz ayrımının ECP'yi nasıl etkileyeceği henüz deneysel olarak test edilmemiş bir hipotez.”
+  > “Bu yöntemin Türkçede de işe yarayıp yaramayacağını değerlendirdik. Literatür taramamızda Türkçe üzerinde doğrudan bir SPASM veya ECP testine rastlamadık; Syn-TurnTurk ve TurkBench farklı görevlere odaklanıyor. Ortadaki örneğe baktığımızda İngilizcede I ve you açık özne zamiri, me ise nesne zamiri olarak cümlede yer alıyor. Türkçede ise özneler düşüyor ve kişi bilgisi -um ile -sin fiil eklerine taşınıyor; Bana ise dolaylı tümleç oluyor. Türkçenin bu eklemeli yapısının, özne düşürme özelliğinin ve sen-siz ayrımının ECP'yi nasıl etkileyeceği henüz deneysel olarak test edilmemiş bir hipotez.”
 
 ---
 
